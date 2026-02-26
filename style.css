@@ -1,0 +1,45 @@
+ body {
+    font-family: 'Times New Roman', Times, serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif, 'Times New Roman', Times, serif;        
+    background: #f3b7d8;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+  }
+  #resultado{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+ .card {
+    background: rgb(255, 79, 150);        
+    padding: 15px;
+    width: 160px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+ }
+h1{
+    color: rgb(118, 1, 64);
+}
+.linha{
+    color: white;
+}
+h3{
+    color:rgb(118, 1, 64);
+}
+.meu-botao{
+    background-color: rgb(118, 1, 64);
+    color: white;
+    font-family: 'Times New Roman', Times, serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif, 'Times New Roman', Times, serif;
+    font-size: x-large;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+
+}
+  button{
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <title>Painel de Tabuadas</title>
+</head>
+<body>
+    
+    <h1> Painel de Tabuadas </h1>
+
+    <button class="meu-botao" onclick="gerarTabuadas()">Gerar Tabuadas</button>
+   
+    <!--cria uma div vazia pra receber as tabuadas depois que o botão for apertado-->
+    <div id="resultado"></div>
+
+    <script>
+        
+        function gerarTabuadas() {
+            //variavel conteudo, começa vazia 
+            //vai armazenar todo o html das tabuadas
+            let conteudo = "";
+           
+            //loop de repetição
+            for (let i = 1; i <= 10; i++) {
+
+                //cria os cards para exibir as tabuadas
+                conteudo += `<div class="card">`;
+                conteudo += `<h3>Tabuada do ${i}</h3>`;
+
+                for (let t = 1; t <= 10; t++) {
+
+                    let resultado = i * t;
+
+                    conteudo += `<div class="linha">${i} x ${t} = ${resultado}</div>`;
+                }
+
+                conteudo += `</div>`;
+            }
+
+            document.getElementById("resultado").innerHTML = conteudo;
+        }
+    </script>
+</body>
+</html>
